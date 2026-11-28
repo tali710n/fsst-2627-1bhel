@@ -1,16 +1,14 @@
 import pygame
 
-pygame.init() 
+pygame.init()
 
-# 1. Fenster
+#Fesnter
 resolution = (1024, 768)
-pygame.display.set_mode(resolution)
+screen = pygame.display.set_mode(resolution)
 
-# 2. Game loop
+#Game Loop
 while True:
-
-    # 3. Event Handler
-    events = pygame.event.get()
-    for event in events:
-        if event.type == 256:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            pygame.quit()
             exit()
