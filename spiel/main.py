@@ -15,7 +15,7 @@ y = (HEIGHT - h)// 2
 player = pygame.Rect(x, y, w, h)
 
 
-# 2. Game loop
+# 2. Game Loop
 running = True
 while running:
 
