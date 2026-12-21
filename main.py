@@ -30,6 +30,7 @@ while running:
     
     #Movements
     PLAYER_SPEED = 3
+
     keys = pygame.key.get_pressed()
     if keys[pygame.K_a]:
         player.x -= PLAYER_SPEED
@@ -39,7 +40,24 @@ while running:
         player.y -= PLAYER_SPEED
     if keys[pygame.K_s]:
         player.y += PLAYER_SPEED
+    
 
+    #Borderssss 
+    if keys[pygame.K_r]:
+        player.x = x
+        player.y = y
+
+    if player.x < 0:
+        player.x = 0
+
+    if player.x > WIDTH - w:
+        player.x = WIDTH - w
+
+    if player.y < 0:
+        player.y = 0
+
+    if player.y > HEIGHT - h:
+       player.y = HEIGHT - h
 
 
 
