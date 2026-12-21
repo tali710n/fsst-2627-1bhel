@@ -4,18 +4,18 @@ pygame.init()
 
 FPS = 60
 # 1. Fenster
-resolution = (1024, 768)
+resolution = WIDTH, HEIGHT = (1024, 768)
 screen = pygame.display.set_mode(resolution)
 clock = pygame.time.Clock()
 
 # Spieler anlegen
 w, h = 100, 100
 x = (WIDTH - w) // 2
-y = (HEIGHT - h)// 2
+y = (HEIGHT - h) // 2
 player = pygame.Rect(x, y, w, h)
 
 
-# 2. Game Loop
+# 2. Game loop
 running = True
 while running:
 
